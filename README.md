@@ -27,7 +27,7 @@ A laptop gets stolen in a taxi. A hard drive dies the night before a presentatio
 
 - Smart compression
 - Authomatic Timestamps
-- Automated backup Rotation 
+- Automated backup Rotation  
 
 ## installation and setup
 
@@ -63,4 +63,3 @@ Junior bash developer
 👨🏽‍💻 Email: <abigailbekwah@gmail.com>​
 
 🌍 Based in Cameroon | Open to remote opportunities
-Was able to understand the question at a point
