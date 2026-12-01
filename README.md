@@ -1,6 +1,6 @@
 # bash-backup-tools
 
-A backup tools for all your documents, files and any other thing in your laptop to avoid some incidents that can happen with the laptop or you hard drive.
+A backup tools for all your documents, files and any other thing in your laptop to avoid some incidents that can happen with the laptop or your hard drive.
 
 ## Problem_Statement​
 
@@ -11,47 +11,48 @@ A laptop gets stolen in a taxi. A hard drive dies the night before a presentatio
 - safe space and stay organised
 - Cleans up old backup authomatically
 - Prevent errors and crashes
-- Keep your files and document safe
+- Keep your files and documents safe
 
 ## Tech stack
 
 - Bash
-- GZip
-- Git & Github
+- GZip and Tar
+- Git & GitHub
 
 ## screenshot
 
-![bash script] [text]
+ ![alt text](<asset/image/Screenshot From 2026-12-02 00-55-53.png>)
 
 ## Features​
 
 - Smart compression
 - Authomatic Timestamps
 - Automated backup Rotation  
+- Compressed .tar.gz bachups  
 
 ## installation and setup
 
 clone the repository
 
-```bash
-git clone https://github.com/abigailbekwah/bash-backup.git
+git clone [https://github.com/abigailbekwah/bash-backup.git]
 
 - cd Bash-backup.sh
 - chmod +x backup.sh
-- ./backup.sh
-```
+- ./backup.sh SOURCE
+- ./backup.sh ~/Documents
 
 ## Challenges faces
 
-Heading linter errors
-How to follow the right path of the task
+How to follow the right path of the project
 How to insert the functions and the variables
 Reading the question and interpret it into command in the VS code
+Testing scripts and using shellcheck
+Creating a compressed backups using tar and gzip
 
 ## 📚 what i learnt
 
-How to understand the question better
-I was able to run some few command
+Writing and organising bash functions.
+Working with variable and command-line arguments
 Get to know how to run my codes on the terminal
 
 ## Author​
